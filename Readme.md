@@ -173,7 +173,6 @@ Developing a modern web application with API-driven architecture, database manag
 
 ---
 
-## 🏆 08. ACHIEVEMENTS
 
 ## 🏆 08. GITHUB ACHIEVEMENTS
 
@@ -190,6 +189,8 @@ Developing a modern web application with API-driven architecture, database manag
 *Building projects. Learning technologies. Growing every day.*
 
 </div>
+
+
 ---
 
 ## 🌌 09. THE FUTURE IS INTELLIGENT
