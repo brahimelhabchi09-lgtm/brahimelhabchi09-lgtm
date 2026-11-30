@@ -175,12 +175,21 @@ Developing a modern web application with API-driven architecture, database manag
 
 ## 🏆 08. ACHIEVEMENTS
 
+## 🏆 08. GITHUB ACHIEVEMENTS
+
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=brahimelhabchi09-lgtm&theme=algolia&no-frame=true&no-bg=true&column=7"/>
+<a href="https://github.com/brahimelhabchi09-lgtm?tab=achievements">
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Achievements-06B6D4?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**Every contribution is another step forward.**
+
+*Building projects. Learning technologies. Growing every day.*
 
 </div>
-
 ---
 
 ## 🌌 09. THE FUTURE IS INTELLIGENT
